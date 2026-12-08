@@ -11,12 +11,12 @@ plugins, trying practical patterns, and keeping the reusable pieces here.
 
 | Day | Project | What's here |
 | --- | --- | --- |
-| [02](https://themanifest.dev/collections/advent-2026/day-02) | [Declarative Agent Explainer](12-2/README.md) | A focused Microsoft 365 Copilot agent, sample evaluation prompts, and an instruction-refinement diff. |
-| [03](https://themanifest.dev/collections/advent-2026/day-03) | [Microsoft Learn Helper](12-3/MicrosoftLeanerHelperPlugin/README.md) | A plugin using the public Microsoft Learn MCP server, a Cowork project, and live integration tests. |
+| [02](https://themanifest.dev/collections/advent-2026/day-02) | [Declarative Agent Explainer](day-02-declarative-agent/README.md) | A focused Microsoft 365 Copilot agent, sample evaluation prompts, and an instruction-refinement diff. |
+| [03](https://themanifest.dev/collections/advent-2026/day-03) | [Microsoft Learn Helper](day-03-microsoft-learn-helper/MicrosoftLeanerHelperPlugin/README.md) | A plugin using the public Microsoft Learn MCP server, a Cowork project, and live integration tests. |
 
-More entries will be added as I work through the calendar. The existing
-`12-2` and `12-3` directory names correspond to December 2 and 3. Day 4 has
-no source files to share yet.
+More entries will be added as I work through the calendar. Project folders
+use `day-NN-description` names to match each Advent day and sort in order.
+Day 4 has no source files to share yet.
 
 ## Try the projects
 

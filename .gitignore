@@ -15,10 +15,10 @@ dist/
 
 # Personal deployment records and captured evaluation runs
 DEV-DEPLOYMENT.md
-12-3/MicrosoftLeanerHelperPlugin/package-lock.json
-12-2/evals/*
-!12-2/evals/prompts.json
-!12-2/evals/instruction-change-v2.diff
+day-03-microsoft-learn-helper/MicrosoftLeanerHelperPlugin/package-lock.json
+day-02-declarative-agent/evals/*
+!day-02-declarative-agent/evals/prompts.json
+!day-02-declarative-agent/evals/instruction-change-v2.diff
 
 # OS metadata
 .DS_Store
