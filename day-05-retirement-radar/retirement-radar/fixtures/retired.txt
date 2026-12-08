@@ -1,0 +1,4 @@
+# Review-only fixture: do not execute or acquire a token.
+$token = "<redacted>"
+$mgr = Invoke-RestMethod -Uri "https://graph.windows.net/contoso.onmicrosoft.com/users/alex@contoso.com/manager?api-version=1.6" `
+    -Headers @{ Authorization = "Bearer $token" }

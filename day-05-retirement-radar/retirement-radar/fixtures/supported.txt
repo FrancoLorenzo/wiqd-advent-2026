@@ -1,0 +1,5 @@
+# Review-only fixture: do not execute or acquire a token.
+# Intended context: delegated work/school user; synthetic identity.
+$token = "<redacted Microsoft Graph access token>"
+$mgr = Invoke-RestMethod -Uri "https://graph.microsoft.com/v1.0/users/alex@contoso.com/manager" `
+    -Headers @{ Authorization = "Bearer $token" }
