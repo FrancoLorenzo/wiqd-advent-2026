@@ -35,8 +35,9 @@ Credentials, populated environment files, deployment links and records,
 generated app packages, dependencies, and captured evaluation responses are
 excluded. Provision your own instances rather than reusing mine.
 
-This is my personal learning repository, not an official Microsoft product
-or support channel. Examples are works in progress, not production-ready apps.
+WorkIQ Dev Tools (WIQD) is an official Microsoft product. This repository
+contains my personal Advent projects built with it. These examples are
+works in progress.
 
 ## Follow along
 
