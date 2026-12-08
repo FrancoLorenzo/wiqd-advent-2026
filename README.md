@@ -1,3 +1,5 @@
+![WIQD Advent 2026: A season of building. A festive coding banner with a green Christmas tree and orange gifts.](assets/advent-banner.svg)
+
 # WIQD Advent 2026
 
 My hands-on projects and experiments for
