@@ -1,0 +1,7 @@
+{
+  "name": "retirement-radar",
+  "version": "1.0.1",
+  "description": "Review Microsoft dependency lifecycles with official evidence; never execute reviewed code.",
+  "skills": "./appPackage/skills",
+  "mcpServers": "./.mcp.json"
+}

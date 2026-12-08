@@ -1,0 +1,11 @@
+diff --git a/demo/legacy-admin-script.txt b/demo/legacy-admin-script.txt
+--- a/demo/legacy-admin-script.txt
++++ b/demo/legacy-admin-script.txt
+@@ -15,4 +15,4 @@
+-# Look up a manager directly through the Graph endpoint
+-$token = "<redacted>"
+-$mgr = Invoke-RestMethod -Uri "https://graph.windows.net/contoso.onmicrosoft.com/users/alex@contoso.com/manager?api-version=1.6" `
++# Look up a manager through Microsoft Graph using a token for that resource
++$token = "<redacted Microsoft Graph access token>"
++$mgr = Invoke-RestMethod -Uri "https://graph.microsoft.com/v1.0/users/alex@contoso.com/manager" `
+     -Headers @{ Authorization = "Bearer $token" }

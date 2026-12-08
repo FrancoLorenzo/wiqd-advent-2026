@@ -1,0 +1,6 @@
+# Review-only fixture. This is a deliberately synthetic, unverified package
+# name, not a claim that Microsoft ships it. Do not install or execute it.
+# Archived inventory has no vendor URL, platform, or lifecycle notice.
+Package: Microsoft.Contoso.DirectoryBridge
+Version: 0.1.0
+Purpose: nightly directory reporting
