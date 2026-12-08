@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.31/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.31",
+  "version": "1.0.0",
+  "id": "${{TEAMS_APP_ID}}",
+  "developer": {
+    "name": "Doc Diagram Development",
+    "websiteUrl": "https://www.example.com",
+    "privacyUrl": "https://www.example.com/privacy",
+    "termsOfUseUrl": "https://www.example.com/termofuse"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "doc-diagram${{APP_NAME_SUFFIX}}",
+    "full": "Documentation Diagram (Development)"
+  },
+  "description": {
+    "short": "Source-grounded Microsoft architecture diagrams.",
+    "full": "Use current Microsoft Learn sources to produce a component list, a Mermaid diagram, and a source-to-relationship evidence table."
+  },
+  "accentColor": "#FFFFFF",
+  "validDomains": [],
+  "agentSkills": [
+    {
+      "folder": "skills/doc-diagram"
+    }
+  ],
+  "agentConnectors": [
+    {
+      "id": "microsoft-learn",
+      "displayName": "Microsoft Learn",
+      "description": "Search Microsoft Learn documentation and fetch complete source pages for architecture evidence.",
+      "toolSource": {
+        "remoteMcpServer": {
+          "mcpServerUrl": "https://learn.microsoft.com/api/mcp",
+          "authorization": {
+            "type": "None"
+          },
+          "mcpToolDescription": {
+            "file": "tools/microsoft-learn.json"
+          }
+        }
+      }
+    }
+  ]
+}
