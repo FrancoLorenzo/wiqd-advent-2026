@@ -1,0 +1,8 @@
+{
+  "name": "microsoft-learn-helper",
+  "version": "1.0.0",
+  "description": "Microsoft Learn Helper: search official documentation, find code samples, and read Microsoft Learn pages.",
+  "keywords": ["microsoft-learn", "documentation", "code-samples", "mcp"],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

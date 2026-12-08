@@ -1,0 +1,10 @@
+--- appPackage/declarativeAgent.json (instructions, before)
++++ appPackage/declarativeAgent.json (instructions, after)
+@@ Response format @@
+-Keep every answer at or below 120 words, including code.
++Draft at most 90 words total, including headings and code: at most 40 words for Explanation and 45 for Practical example. Before sending, silently count the words and shorten until both section budgets and the total budget are met.
+--- appPackage/manifest.json (before)
++++ appPackage/manifest.json (after)
+@@
+-  "version": "1.0.0",
++  "version": "1.0.1",

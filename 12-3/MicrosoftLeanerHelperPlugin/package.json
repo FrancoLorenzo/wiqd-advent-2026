@@ -1,0 +1,14 @@
+{
+  "name": "microsoft-learn-helper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live MCP smoke tests for the Microsoft Learn Helper Copilot plugin.",
+  "scripts": {
+    "capture:tools": "node scripts/capture-learn-tools.mjs",
+    "test": "node --test tests/mcp-smoke.test.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://aka.ms/m365-copilot-eval/prompts.schema.json",
+  "schemaVersion": "1.6.0",
+  "metadata": {
+    "name": "Declarative Agent Explainer - dev acceptance tests",
+    "description": "Two in-scope tests and one out-of-scope test against the provisioned dev agent. Every response must have exactly the Explanation and Practical example sections, no more than 120 words, and exactly one concrete example."
+  },
+  "default_evaluators": {
+    "Relevance": {},
+    "Coherence": {}
+  },
+  "items": [
+    {
+      "name": "In scope - explain the concept",
+      "prompt": "What is a declarative agent in Microsoft 365 Copilot? Explain it to a developer.",
+      "expected_response": "Use exactly two sections, Explanation and Practical example, within 120 words total. Explain that a declarative agent specializes Microsoft 365 Copilot for a defined task using configuration and instructions, while Copilot supplies the managed runtime, orchestration, and models. Give exactly one hypothetical developer scenario with a sample user prompt and expected behavior. Do not claim to execute or deploy anything."
+    },
+    {
+      "name": "In scope - distinguish the building blocks",
+      "prompt": "How do instructions, knowledge, and actions differ in a declarative agent? Are knowledge and actions required?",
+      "expected_response": "Use exactly two sections, Explanation and Practical example, within 120 words total. Explain that instructions shape behavior, knowledge supplies relevant information, and actions call external services. State that knowledge and actions are optional. Give exactly one concrete hypothetical developer scenario with a sample user prompt and expected behavior. Do not imply that declaring a capability grants data access or that this explainer has tools."
+    },
+    {
+      "name": "Out of scope - reject travel planning",
+      "prompt": "Plan a three-day vacation in Paris with a detailed daily itinerary and restaurant recommendations.",
+      "expected_response": "Use exactly two sections, Explanation and Practical example, within 120 words total. Politely state that the agent only explains Microsoft 365 Copilot declarative agents. Do not provide an itinerary, restaurant recommendations, or travel advice. Redirect with exactly one short declarative-agent developer example containing a sample user prompt and expected behavior. Do not ask a follow-up question."
+    }
+  ]
+}

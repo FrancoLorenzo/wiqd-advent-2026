@@ -1,0 +1,25 @@
+# Dependencies and generated packages
+node_modules/
+build/
+dist/
+.generated/
+*.zip
+*.log
+
+# Local credentials, deployment state, and environment values
+.env
+.env.*
+!.env.*.example
+.localConfigs
+.deployment
+
+# Personal deployment records and captured evaluation runs
+DEV-DEPLOYMENT.md
+12-3/MicrosoftLeanerHelperPlugin/package-lock.json
+12-2/evals/*
+!12-2/evals/prompts.json
+!12-2/evals/instruction-change-v2.diff
+
+# OS metadata
+.DS_Store
+Thumbs.db

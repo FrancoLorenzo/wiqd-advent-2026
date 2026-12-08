@@ -1,0 +1,45 @@
+# WIQD Advent 2026
+
+My hands-on projects and experiments for
+[A WIQD Christmas - Advent 2026](https://themanifest.dev/collections/advent-2026)
+from The Manifest.
+
+I'm following along with **WorkIQ Dev Tools (WIQD)**, building agents and
+plugins, trying practical patterns, and keeping the reusable pieces here.
+
+## What I've built so far
+
+| Day | Project | What's here |
+| --- | --- | --- |
+| [02](https://themanifest.dev/collections/advent-2026/day-02) | [Declarative Agent Explainer](12-2/README.md) | A focused Microsoft 365 Copilot agent, sample evaluation prompts, and an instruction-refinement diff. |
+| [03](https://themanifest.dev/collections/advent-2026/day-03) | [Microsoft Learn Helper](12-3/MicrosoftLeanerHelperPlugin/README.md) | A plugin using the public Microsoft Learn MCP server, a Cowork project, and live integration tests. |
+
+More entries will be added as I work through the calendar. The existing
+`12-2` and `12-3` directory names correspond to December 2 and 3. Day 4 has
+no source files to share yet.
+
+## Try the projects
+
+Start with each project's README for requirements and instructions.
+The Microsoft Learn Helper CLI plugin uses a public endpoint and needs no
+API key; its live tests require Node.js 18 or newer and network access.
+
+Microsoft 365 provisioning requires your own account, appropriate access,
+and local environment configuration. Copy the included `.env.*.example`
+files to their corresponding `.env.*` names before provisioning. Replace
+development-only manifest metadata before distributing an app package.
+
+## What stays local
+
+Credentials, populated environment files, deployment links and records,
+generated app packages, dependencies, and captured evaluation responses are
+excluded. Provision your own instances rather than reusing mine.
+
+This is my personal learning repository, not an official Microsoft product
+or support channel. Examples are works in progress, not production-ready apps.
+
+## Follow along
+
+- [The Advent calendar](https://themanifest.dev/collections/advent-2026)
+- [My GitHub profile](https://github.com/FrancoLorenzo)
+- Share your own progress with **#WIQDAdvent**.
