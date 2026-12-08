@@ -9,15 +9,17 @@ plugins, trying practical patterns, and keeping the reusable pieces here.
 
 ## What I've built so far
 
-| Day | Project | What's here |
-| --- | --- | --- |
-| [02](https://themanifest.dev/collections/advent-2026/day-02) | [Declarative Agent Explainer](day-02-declarative-agent/README.md) | A focused Microsoft 365 Copilot agent, sample evaluation prompts, and an instruction-refinement diff. |
-| [03](https://themanifest.dev/collections/advent-2026/day-03) | [Microsoft Learn Helper](day-03-microsoft-learn-helper/MicrosoftLeanerHelperPlugin/README.md) | A plugin using the public Microsoft Learn MCP server, a Cowork project, and live integration tests. |
-| [04](https://themanifest.dev/collections/advent-2026/day-04) | [Documentation diagram](day-04-doc-diagram/doc-diagram/README.md) | A source-grounded diagram skill with a Microsoft Learn MCP connector and edge-case evaluations. |
-| [05](https://themanifest.dev/collections/advent-2026/day-05) | [Retirement Radar](day-05-retirement-radar/retirement-radar/README.md) | Evidence-backed dependency reviews, three classification fixtures, and an isolated Azure AD Graph migration proposal. |
+| Day | Project | What's here | What I learned |
+| --- | --- | --- | --- |
+| [02](https://themanifest.dev/collections/advent-2026/day-02) | [Declarative Agent Explainer](day-02-declarative-agent/README.md) | A focused Microsoft 365 Copilot agent, sample evaluation prompts, and an instruction-refinement diff. | A focused declarative agent starts with clear instructions and conversation starters; explicit acceptance criteria help refine its scope and responses. |
+| [03](https://themanifest.dev/collections/advent-2026/day-03) | [Microsoft Learn Helper](day-03-microsoft-learn-helper/MicrosoftLeanerHelperPlugin/README.md) | A plugin using the public Microsoft Learn MCP server, a Cowork project, and live integration tests. | Skills guide the workflow, while MCP tools provide live evidence. Searching documentation, fetching a full page, and finding code samples serve different purposes. |
+| [04](https://themanifest.dev/collections/advent-2026/day-04) | [Documentation diagram](day-04-doc-diagram/doc-diagram/README.md) | A source-grounded diagram skill with a Microsoft Learn MCP connector and edge-case evaluations. | Every diagram relationship needs evidence. Unsupported assumptions should be called out, not turned into plausible-looking arrows. |
+| [05](https://themanifest.dev/collections/advent-2026/day-05) | [Retirement Radar](day-05-retirement-radar/retirement-radar/README.md) | Evidence-backed dependency reviews, three classification fixtures, and an isolated Azure AD Graph migration proposal. | Retired, unsupported, and undocumented are different states. Successful provisioning is not proof that the packaged skill works in Cowork; verify its actual invocation and evidence. |
 
 More entries will be added as I work through the calendar. Project folders
 use `day-NN-description` names to match each Advent day and sort in order.
+For each completed exercise, I update this table with its artifacts and a
+concise takeaway grounded in what I actually tried and observed.
 
 ## Try the projects
 
