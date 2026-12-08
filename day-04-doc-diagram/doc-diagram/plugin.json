@@ -1,0 +1,8 @@
+{
+  "name": "doc-diagram",
+  "version": "1.0.0",
+  "description": "Create source-grounded component diagrams from current Microsoft Learn documentation.",
+  "keywords": ["microsoft-learn", "documentation", "mermaid", "mcp"],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
