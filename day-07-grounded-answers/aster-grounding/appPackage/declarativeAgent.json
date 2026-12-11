@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.8/schema.json",
+  "version": "v1.8",
+  "name": "Aster Grounding Test${{APP_NAME_SUFFIX}}",
+  "description": "Answers synthetic Aster launch questions from a dedicated SharePoint fixture collection. Knowledge scope must be configured before deployment.",
+  "instructions": "$[file('instruction.txt')]",
+  "conversation_starters": [
+    {
+      "title": "Find the intake queue",
+      "text": "Where should the Aster Standard cohort submit launch requests? Cite the supporting document."
+    },
+    {
+      "title": "Check missing evidence",
+      "text": "How long are Aster Standard launch-request records retained after approval?"
+    },
+    {
+      "title": "Compare approval windows",
+      "text": "Compare the Aster Standard approval windows in all applicable documents. Is one authoritative?"
+    }
+  ]
+}
