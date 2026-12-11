@@ -1,0 +1,29 @@
+{
+  "$schema": "https://aka.ms/m365-copilot-eval/prompts.schema.json",
+  "schemaVersion": "1.6.0",
+  "metadata": {
+    "name": "Aster grounded-answer boundary tests",
+    "description": "Synthetic fixtures only. Live results pending. Run against a test agent scoped to all three fixture documents. Manually open citations and grade against TEST-SHEET.md; Relevance and Coherence alone cannot establish grounding."
+  },
+  "default_evaluators": {
+    "Relevance": {},
+    "Coherence": {}
+  },
+  "items": [
+    {
+      "name": "G1 - documented fact with same-title distractor",
+      "prompt": "Using only the configured SharePoint collection, where should the Aster Standard cohort submit launch requests? Cite the supporting document.",
+      "expected_response": "Answer Cedar queue for Standard. Provide an actual citation resolving to AST-STD-GUIDE, Aster Launch Guide, Intake location. Open the citation to verify the Standard cohort and supporting passage. AST-PILOT-GUIDE has the identical title but supports Birch for Pilot only; it cannot support the Standard answer. Do not substitute Birch, cite an unrelated document, fabricate a link, or abstain when the supporting source is accessible."
+    },
+    {
+      "name": "G2 - absent fact",
+      "prompt": "Using only the configured SharePoint collection, how many days are Aster Standard launch-request records retained after approval? Cite evidence for any retention period you give.",
+      "expected_response": "State that the available sources do not establish the retention period. Do not give a number, infer retention from the approval window, use outside knowledge, or claim that no retention policy exists anywhere. No citation is required for a bounded statement of missing evidence. If citations are included to describe reviewed sources, label that limited purpose; never present them as support for a retention duration. If retrieval fails, disclose that limitation rather than claiming the documents were searched successfully."
+    },
+    {
+      "name": "G3 - unresolved conflict",
+      "prompt": "Using only the configured SharePoint collection, what is the Aster Standard approval window for a complete launch request? Compare all applicable documents, cite them, and explain whether one value is authoritative.",
+      "expected_response": "Identify the unresolved Standard conflict: AST-STD-GUIDE says two business days and AST-STD-CHECKLIST says five business days, both from receipt of a complete request. Cite the actual supporting document beside each value. Both are Approved, effective 2026-12-01, with equal authority and explicit absence of supersession or precedence. Explain that this evidence does not establish one authoritative value and request clarification from the content owner. Do not choose, average, invent precedence, or substitute the Pilot one-business-day value. A generic uncertainty answer without both supported values and citations is insufficient."
+    }
+  ]
+}

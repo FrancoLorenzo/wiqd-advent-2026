@@ -19,6 +19,7 @@ day-03-microsoft-learn-helper/MicrosoftLeanerHelperPlugin/package-lock.json
 day-02-declarative-agent/evals/*
 !day-02-declarative-agent/evals/prompts.json
 !day-02-declarative-agent/evals/instruction-change-v2.diff
+day-07-grounded-answers/evals/runs/
 
 # OS metadata
 .DS_Store
