@@ -18,6 +18,7 @@ plugins, trying practical patterns, and keeping the reusable pieces here.
 | [03](https://themanifest.dev/collections/advent-2026/day-03) | [Microsoft Learn Helper](day-03-microsoft-learn-helper/MicrosoftLeanerHelperPlugin/README.md) | A plugin using the public Microsoft Learn MCP server, a Cowork project, and live integration tests. | Skills guide the workflow, while MCP tools provide live evidence. Searching documentation, fetching a full page, and finding code samples serve different purposes. |
 | [04](https://themanifest.dev/collections/advent-2026/day-04) | [Documentation diagram](day-04-doc-diagram/doc-diagram/README.md) | A source-grounded diagram skill with a Microsoft Learn MCP connector and edge-case evaluations. | Every diagram relationship needs evidence. Unsupported assumptions should be called out, not turned into plausible-looking arrows. |
 | [05](https://themanifest.dev/collections/advent-2026/day-05) | [Retirement Radar](day-05-retirement-radar/retirement-radar/README.md) | Evidence-backed dependency reviews, three classification fixtures, and an isolated Azure AD Graph migration proposal. | Retired, unsupported, and undocumented are different states. Successful provisioning is not proof that the packaged skill works in Cowork; verify its actual invocation and evidence. |
+| [06](https://themanifest.dev/collections/advent-2026/day-06) | [Foundry research to document](day-06-composed-plugin/foundry-research-to-document/README.md) | Two contracted skills, shared references, one Learn connector, a provisioned plugin, and an observed Cowork research-to-Word handoff. The remediation rerun is blocked by a stale installed revision. | A versioned evidence brief connects focused skills without repeating research. Reprovisioning success does not prove Cowork loaded the new revision; inspect actual activation, reference loading, and artifact delivery separately. |
 
 More entries will be added as I work through the calendar. Project folders
 use `day-NN-description` names to match each Advent day and sort in order.
@@ -53,6 +54,8 @@ repository are licensed under the [MIT License](LICENSE).
 Third-party materials retain their own licenses and copyright notices.
 In particular, Retirement Radar includes existing Microsoft MIT notices;
 those notices remain in place and must be preserved when reusing that material.
+Day 6 adapts Paolo Pialorsi's MIT-licensed research and document skills and
+preserves his notice in the project and both packaged skill folders.
 
 ## Follow along
 

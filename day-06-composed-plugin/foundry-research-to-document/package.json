@@ -1,0 +1,12 @@
+{
+  "name": "day-06-foundry-research-to-document",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "node scripts/prepare.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
