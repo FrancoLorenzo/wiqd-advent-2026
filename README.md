@@ -44,6 +44,15 @@ WorkIQ Dev Tools (WIQD) is an official Microsoft product. This repository
 contains my personal Advent projects built with it. These examples are
 works in progress.
 
+## License
+
+Except where otherwise noted, original code and documentation in this
+repository are licensed under the [MIT License](LICENSE).
+
+Third-party materials retain their own licenses and copyright notices.
+In particular, Retirement Radar includes existing Microsoft MIT notices;
+those notices remain in place and must be preserved when reusing that material.
+
 ## Follow along
 
 - [The Advent calendar](https://themanifest.dev/collections/advent-2026)
